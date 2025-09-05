@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets (if you don’t want to upload)
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.csv
+*.npz
+*.npy
+*.h5
+*.pt
+*.pkl
+*.pickle
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
